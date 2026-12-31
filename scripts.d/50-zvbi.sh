@@ -39,7 +39,7 @@ ffbuild_dockerbuild() {
     fi
 
     ./configure "${myconf[@]}"
-    make -C src -j$(nproc)
+    make -C src -j1
     make -C src install DESTDIR="$FFBUILD_DESTDIR"
     make SUBDIRS=. install DESTDIR="$FFBUILD_DESTDIR"
 }
